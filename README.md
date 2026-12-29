@@ -1,8 +1,8 @@
 # Ad Studio
 
-A browser-based tool for creating text-on-solid-background advertisements. Design once, generate AI copy variations, export multiple sizes.
+> **This project is archived.** It still runs on your own computer, but its demo is no longer online. img.pro is the image API for apps where people post photos: **[img.pro](https://img.pro)**
 
-**[Live Demo](https://ads.img.pro)**
+A browser-based tool for creating text-on-solid-background advertisements. Design once, generate AI copy variations, export multiple sizes.
 
 ## Features
 
@@ -18,10 +18,6 @@ A browser-based tool for creating text-on-solid-background advertisements. Desig
 - **No Backend** — Everything runs in your browser
 
 ## Getting Started
-
-### Use Online
-
-Visit [ads.img.pro](https://ads.img.pro) — no installation required.
 
 ### Run Locally
 
