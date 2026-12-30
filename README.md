@@ -1,6 +1,6 @@
 # Ad Studio
 
-> **This project is archived.** It still runs on your own computer, but its demo is no longer online. img.pro is the image API for apps where people post photos: **[img.pro](https://img.pro)**
+> **This project is archived.** It still runs on your own computer, but its demo is no longer online. img.pro is an image upload API for user photos: **[img.pro](https://img.pro)**
 
 A browser-based tool for creating text-on-solid-background advertisements. Design once, generate AI copy variations, export multiple sizes.
 
